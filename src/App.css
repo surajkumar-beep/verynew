@@ -689,7 +689,7 @@
 
 .reveal.visible {
   opacity: 1;
-  animation: var(--slide, riseIn) 0.9s var(--ease) backwards;
+  animation: var(--slide, riseIn) 1.5s var(--ease) backwards;
   animation-delay: calc(var(--i, 0) * 90ms);
 }
 
